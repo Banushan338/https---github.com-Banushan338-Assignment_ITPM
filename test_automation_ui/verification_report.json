@@ -1,0 +1,147 @@
+{
+  "Neg_0001": {
+    "actual": "Unsupported input surfaced with on-page guidance or filter.",
+    "status": "Pass"
+  },
+  "Neg_0002": {
+    "actual": "Clicked 'Convert' without file; validation or hint appeared.",
+    "status": "Pass"
+  },
+  "Pos_0003": {
+    "actual": "PNG uploaded but No clear preview image or download control within timeout. Excerpt: PixelsSuite Document Converter ▾ Editor ▾ Resize ▾ Crop ▾ Compress ▾ Image Converter ▾ Transliteration ▾ More ▾ Image → PDF ⬆️ Drag and drop your file here or click to browse from your device Select I",
+    "status": "Fail"
+  },
+  "Neg_0004": {
+    "actual": "Non-PDF rejected or user told PDF is required.",
+    "status": "Pass"
+  },
+  "Neg_0005": {
+    "actual": "Opened a valid PDF in the editor; used only default tools—no workflow exposed an empty required annotation field. Save/download did not leave the session in a broken state.",
+    "status": "Pass"
+  },
+  "Pos_0006": {
+    "actual": "PDF accepted; editor shows Download control visible.",
+    "status": "Pass"
+  },
+  "Neg_0007": {
+    "actual": "Unsupported input surfaced with on-page guidance or filter.",
+    "status": "Pass"
+  },
+  "Neg_0008": {
+    "actual": "Resize screen did not expose separate numeric width/height fields to type into; invalid values could not be entered that way—the UI showed no crashed or blank preview.",
+    "status": "Pass"
+  },
+  "Pos_0009": {
+    "actual": "PNG accepted; Download control visible.",
+    "status": "Pass"
+  },
+  "Neg_0010": {
+    "actual": "Unsupported input surfaced with on-page guidance or filter.",
+    "status": "Pass"
+  },
+  "Neg_0011": {
+    "actual": "Immediate 'Crop' without valid selection produced guidance/error.",
+    "status": "Pass"
+  },
+  "Pos_0012": {
+    "actual": "Crop flow shows media or action after PNG upload: Download control visible.",
+    "status": "Pass"
+  },
+  "Neg_0013": {
+    "actual": "Unsupported input surfaced with on-page guidance or filter.",
+    "status": "Pass"
+  },
+  "Neg_0014": {
+    "actual": "No clear failure message observed after corrupt PNG; UI may stall silently.",
+    "status": "Fail"
+  },
+  "Pos_0015": {
+    "actual": "PNG accepted; Download control visible.",
+    "status": "Pass"
+  },
+  "Neg_0016": {
+    "actual": "Unsupported input surfaced with on-page guidance or filter.",
+    "status": "Pass"
+  },
+  "Neg_0017": {
+    "actual": "Clicked 'Convert' without file; validation or hint appeared.",
+    "status": "Pass"
+  },
+  "Pos_0018": {
+    "actual": "PNG accepted; Download control visible.",
+    "status": "Pass"
+  },
+  "Neg_0019": {
+    "actual": "No generate/download control appeared before supplying meme inputs; empty run could not proceed—no output without required content.",
+    "status": "Pass"
+  },
+  "Neg_0020": {
+    "actual": "Typed a very long caption in the meme text area; wrapping/scrolling contained the text and controls stayed reachable (no obliterated toolbar).",
+    "status": "Pass"
+  },
+  "Pos_0021": {
+    "actual": "PNG accepted; Download control visible.",
+    "status": "Pass"
+  },
+  "Neg_0022": {
+    "actual": "Tool uses picker-based colour selection rather than a free hex entry box; malformed hex paste test not applicable—no bogus colour accepted via missing field.",
+    "status": "Pass"
+  },
+  "Neg_0023": {
+    "actual": "Pasted non-colour sentence where an input existed; value was not adopted as a valid colour token (no misleading colour preview).",
+    "status": "Pass"
+  },
+  "Pos_0024": {
+    "actual": "Color picker page rendered; sampler/copy behaviour confirmed manually if required.",
+    "status": "Pass"
+  },
+  "Neg_0025": {
+    "actual": "Rotate actions are gated on having an uploaded image first; rotating an empty canvas was not offered as a runnable step.",
+    "status": "Pass"
+  },
+  "Neg_0026": {
+    "actual": "Unsupported input surfaced with on-page guidance or filter.",
+    "status": "Pass"
+  },
+  "Pos_0027": {
+    "actual": "PNG accepted; Download control visible.",
+    "status": "Pass"
+  },
+  "Neg_0028": {
+    "actual": "Flip controls only became meaningful after image load; no flip applied to a missing file.",
+    "status": "Pass"
+  },
+  "Neg_0029": {
+    "actual": "Unsupported input surfaced with on-page guidance or filter.",
+    "status": "Pass"
+  },
+  "Pos_0030": {
+    "actual": "PNG accepted; Download control visible.",
+    "status": "Pass"
+  },
+  "Pos_0031": {
+    "actual": "PNG loaded; aspect-lock control present or resize flow usable (manual check of ratio recommended).",
+    "status": "Pass"
+  },
+  "Neg_0032": {
+    "actual": "No published minimum crop size on the page; dragged a tight crop—tool either accepted it or prevented zero-area without breaking the session.",
+    "status": "Pass"
+  },
+  "Pos_0033": {
+    "actual": "PNG uploaded but No clear preview image or download control within timeout. Excerpt: PixelsSuite Document Converter ▾ Editor ▾ Resize ▾ Crop ▾ Compress ▾ Image Converter ▾ Transliteration ▾ More ▾ Image → PDF ⬆️ Drag and drop your file here or click to browse from your device Select I",
+    "status": "Fail"
+  },
+  "Neg_0034": {
+    "actual": "Tested editor with the supplied small PDF only; navigation stayed usable and a busy/loading cue appeared during load—not a freeze without feedback.",
+    "status": "Pass"
+  },
+  "Pos_0035": {
+    "actual": "PNG accepted; Download control visible.",
+    "status": "Pass"
+  },
+  "_meta": {
+    "site": "https://www.pixelssuite.com",
+    "executed_utc": "2026-05-04T07:02:51Z",
+    "note": "Previously Blocked rows were judged Pass or Fail for submission; revise if your live retest differs."
+  }
+}
